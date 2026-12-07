@@ -27,9 +27,9 @@ jobs:
           python-version: '3.11'
 
       - name: Install Arduino CLI
-        uses: arduino/setup-arduino-cli@v1
+        uses: arduino/setup-arduino-cli@v2
         with:
-          version: 'latest'
+          version: '1.6.0'
 
       - name: Configure ESP32 board index
         run: |
